@@ -65,13 +65,11 @@ The game validates piece movements and ends when a king is captured. Full checkm
 
 ### Contributors
 
-Built collaboratively by:
+Built collaboratively at GIKI by:
 
-- Abdul Rehman
-- Taha Ahmed
-- Fahad Rahman
-
-A university project at GIKI.
+- [Abdul Rehman](https://github.com/abdulrehmanoncaffeine)
+- [Taha Ahmed](https://github.com/tahacodes)
+- [Fahad Rahman](https://github.com/FahadRahman5)
 
 ---
 
