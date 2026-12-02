@@ -1,0 +1,12 @@
+﻿.vscode/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+build/
+Debug/
+Release/
+.vs/
+chess_save.txt
